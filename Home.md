@@ -5,4 +5,5 @@ Welcome to the Mob Per Minute Wiki!
 Put the MobMins.jar in your plugins folder.
 
 ### Questions or found a bug?
-Have any questions or found a bug? Let me know! chillbusiness@hotmail.com
+Have any questions or found a bug?
+Post bug reports in Issues, and questions can be answered by email. chillbusiness@hotmail.com
